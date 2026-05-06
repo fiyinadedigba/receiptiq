@@ -1,36 +1,91 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ReceiptIQ (Frontend MVP)
 
-## Getting Started
+ReceiptIQ is a polished, mobile-first frontend prototype that helps users understand **why** their grocery and everyday spending is increasing by analyzing uploaded receipts (mock data only for now).
 
-First, run the development server:
+## Tech
+
+- Next.js (App Router)
+- React
+- Tailwind CSS
+- Framer Motion
+- Lightweight i18n (English + German via JSON)
+- PostHog (analytics)
+- Formspree (waitlist storage via API route)
+
+## Local dev
 
 ```bash
+cd receiptiq
+npm install
+# copy env template
+cp .env.example .env.local
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## MVP flow (routes)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `/` Welcome
+- `/upload` Upload / sample receipt
+- `/processing` Animated processing state
+- `/summary` Spending summary
+- `/breakdown` What drove the increase
+- `/savings` Smart savings opportunities (probabilistic wording)
+- `/subscribe` Weekly insight waitlist (no backend)
+- `/settings` Language switcher
 
-## Learn More
+## i18n
 
-To learn more about Next.js, take a look at the following resources:
+- Translation files: `i18n/en.json`, `i18n/de.json`
+- Auto-detects from browser language, persists selection in localStorage
+- All UI text is loaded via `useI18n().t(...)`
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Validation: waitlist + analytics setup
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### 1) Formspree (waitlist)
 
-## Deploy on Vercel
+- Create a Formspree form and copy the **form id** (the part after `/f/`).
+- Set it in `.env.local`:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+FORMSPREE_FORM_ID=xxxxx
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Alternatively, set the full endpoint:
+
+```bash
+FORMSPREE_ENDPOINT=https://formspree.io/f/xxxxx
+```
+
+Waitlist submission is handled by `app/api/waitlist/route.ts` (server-side forward to Formspree).
+
+### 2) PostHog (analytics)
+
+Set:
+
+```bash
+NEXT_PUBLIC_POSTHOG_KEY=phc_xxx
+# optional
+NEXT_PUBLIC_POSTHOG_HOST=https://app.posthog.com
+```
+
+### Tracked events
+
+- `clicked_try_demo`
+- `viewed_summary_screen`
+- `clicked_savings_opportunities`
+- `joined_waitlist` (properties: `pricing`)
+- `clicked_would_pay`
+- `clicked_free_version`
+- `selected_interest_option` (properties: `option`)
+
+## Deploy to Vercel
+
+- Push the project to GitHub.
+- Import into Vercel.
+- Add Environment Variables in Vercel project settings:
+  - `FORMSPREE_FORM_ID`
+  - `NEXT_PUBLIC_POSTHOG_KEY`
+  - `NEXT_PUBLIC_POSTHOG_HOST` (optional)
+- Deploy.

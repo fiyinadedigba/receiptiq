@@ -1,0 +1,128 @@
+{
+  "app": {
+    "name": "ReceiptIQ"
+  },
+  "nav": {
+    "back": "Back",
+    "next": "Continue",
+    "skip": "Skip",
+    "settings": "Settings"
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "de": "Deutsch"
+  },
+  "welcome": {
+    "headline": "Know why your spending is increasing.",
+    "subtext": "Upload receipts and see what changed, what got more expensive, and where you may be overspending.",
+    "cta": "Try Demo",
+    "note": "Built for explanations — not charts overload. Calm insights that feel trustworthy."
+  },
+  "upload": {
+    "title": "Upload a receipt",
+    "subtitle": "Start with a photo upload, or try the sample receipt to see how ReceiptIQ explains changes.",
+    "uploadCta": "Upload receipt",
+    "sample": "Use sample receipt",
+    "receiptCard": {
+      "store": "Store",
+      "total": "Total",
+      "items": "Items",
+      "date": "Date"
+    }
+  },
+  "processing": {
+    "title": "Analyzing your receipt…",
+    "subtitle": "Finding price changes, basket shifts, and patterns."
+  },
+  "summary": {
+    "title": "Spending summary",
+    "thisMonth": "This month",
+    "lastMonth": "Last month",
+    "difference": "Difference",
+    "topReason": "Top reason"
+  },
+  "breakdown": {
+    "title": "What drove the increase",
+    "subtitle": "Categories with the biggest contribution to your month-over-month change.",
+    "basketDelta": "You bought {count} extra items compared to your usual basket.",
+    "itemsTitle": "Specific items that increased",
+    "categoriesTitle": "Broader categories",
+    "reasons": {
+      "moreOften": "Bought more often",
+      "priceIncreased": "Price increased",
+      "premiumSwitch": "Switched to a premium brand"
+    }
+  },
+  "savings": {
+    "title": "Smart savings opportunities",
+    "subtitle": "Based on recent local receipt patterns — not guaranteed prices.",
+    "disclaimer": "Insights are probabilistic and may vary by store, region, and week."
+  },
+  "subscribe": {
+    "title": "Get a weekly insight email",
+    "subtitle": "Join the waitlist to receive calm, actionable explanations — once per week.",
+    "emailLabel": "Email address",
+    "emailPlaceholder": "you@example.com",
+    "join": "Join waitlist",
+    "privacy": "We’ll only use your email for product updates and early access.",
+    "pricingQuestion": "Which option fits you best?",
+    "pricePay3": "I would pay €3/month",
+    "priceFreeOnly": "I would use the free version only",
+    "success": "Thanks — you’re on the list.",
+    "interestTitle": "What interested you most?",
+    "interest": {
+      "understanding": "Understanding spending",
+      "saving": "Saving money",
+      "priceComparison": "Price comparison",
+      "habits": "Grocery habits"
+    },
+    "finish": "Finish",
+    "skipQuestion": "Skip question",
+    "errorGeneric": "Something went wrong. Please try again."
+  },
+  "mock": {
+    "topReason": "More ready-to-eat items and snacks than usual",
+    "items": {
+      "milk": "Milk",
+      "paprika": "Paprika",
+      "frozenPizza": "Frozen pizza"
+    },
+    "itemContexts": {
+      "milk": "The average unit price was higher than your recent receipts.",
+      "paprika": "You picked it up more times than usual this month.",
+      "frozenPizza": "You chose a higher-priced brand than your typical pick."
+    },
+    "categories": {
+      "snacks": "Snacks",
+      "readyMeals": "Ready meals",
+      "drinks": "Drinks"
+    },
+    "savings": {
+      "milk": {
+        "title": "Milk is often cheaper at Lidl",
+        "body": "Based on recent local receipt patterns, staples like milk typically cost less there."
+      },
+      "switch3": {
+        "title": "Save €8–€12/week by switching 3 repeat items",
+        "body": "If you swap a few frequent buys to stores that often price them lower, you may reduce weekly spend."
+      },
+      "readyMeals": {
+        "title": "Ready meals are trending up in your basket",
+        "body": "Your convenience category share increased this month — a common driver of higher totals."
+      }
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Keep it simple. Change language anytime."
+  },
+  "thanks": {
+    "title": "You’re all set",
+    "subtitle": "Thanks for helping validate ReceiptIQ.",
+    "body": "We’ll send product updates and early access to the email you shared. If you want, you can run the demo again and explore more insights.",
+    "restartDemo": "Run demo again",
+    "settings": "Language & settings",
+    "home": "Back to home"
+  }
+}

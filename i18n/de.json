@@ -1,0 +1,128 @@
+{
+  "app": {
+    "name": "ReceiptIQ"
+  },
+  "nav": {
+    "back": "Zurück",
+    "next": "Weiter",
+    "skip": "Überspringen",
+    "settings": "Einstellungen"
+  },
+  "language": {
+    "label": "Sprache",
+    "en": "English",
+    "de": "Deutsch"
+  },
+  "welcome": {
+    "headline": "Verstehe, warum deine Ausgaben steigen.",
+    "subtext": "Lade Kassenbons hoch und sieh: was sich geändert hat, was teurer wurde und wo du möglicherweise zu viel ausgibst.",
+    "cta": "Demo starten",
+    "note": "Für Erklärungen gebaut — nicht für Chart-Overload. Ruhige Insights, die Vertrauen schaffen."
+  },
+  "upload": {
+    "title": "Kassenbon hochladen",
+    "subtitle": "Starte mit einem Foto-Upload oder nutze den Beispielbon, um zu sehen, wie ReceiptIQ Veränderungen erklärt.",
+    "uploadCta": "Kassenbon hochladen",
+    "sample": "Beispielbon nutzen",
+    "receiptCard": {
+      "store": "Markt",
+      "total": "Summe",
+      "items": "Artikel",
+      "date": "Datum"
+    }
+  },
+  "processing": {
+    "title": "Kassenbon wird analysiert…",
+    "subtitle": "Preisänderungen, Warenkorb-Verschiebungen und Muster werden erkannt."
+  },
+  "summary": {
+    "title": "Ausgabenübersicht",
+    "thisMonth": "Diesen Monat",
+    "lastMonth": "Letzten Monat",
+    "difference": "Differenz",
+    "topReason": "Hauptgrund"
+  },
+  "breakdown": {
+    "title": "Was den Anstieg verursacht hat",
+    "subtitle": "Kategorien mit dem größten Beitrag zur Veränderung gegenüber dem Vormonat.",
+    "basketDelta": "Du hast {count} Artikel mehr gekauft als in deinem üblichen Warenkorb.",
+    "itemsTitle": "Konkrete Artikel, die gestiegen sind",
+    "categoriesTitle": "Übergeordnete Kategorien",
+    "reasons": {
+      "moreOften": "Häufiger gekauft",
+      "priceIncreased": "Preis gestiegen",
+      "premiumSwitch": "Zu Premium-Marke gewechselt"
+    }
+  },
+  "savings": {
+    "title": "Smarte Sparmöglichkeiten",
+    "subtitle": "Basierend auf aktuellen lokalen Bon-Mustern — keine garantierten Preise.",
+    "disclaimer": "Hinweise sind probabilistisch und können je nach Markt, Region und Woche variieren."
+  },
+  "subscribe": {
+    "title": "Wöchentliche Insights per E-Mail",
+    "subtitle": "Trage dich in die Warteliste ein und erhalte ruhige, umsetzbare Erklärungen — einmal pro Woche.",
+    "emailLabel": "E-Mail-Adresse",
+    "emailPlaceholder": "du@beispiel.de",
+    "join": "Zur Warteliste",
+    "privacy": "Wir nutzen deine E-Mail nur für Produktupdates und frühen Zugang.",
+    "pricingQuestion": "Was passt am besten zu dir?",
+    "pricePay3": "Ich würde 3 €/Monat zahlen",
+    "priceFreeOnly": "Ich würde nur die kostenlose Version nutzen",
+    "success": "Danke — du bist eingetragen.",
+    "interestTitle": "Was hat dich am meisten interessiert?",
+    "interest": {
+      "understanding": "Ausgaben verstehen",
+      "saving": "Geld sparen",
+      "priceComparison": "Preisvergleich",
+      "habits": "Einkaufsgewohnheiten"
+    },
+    "finish": "Fertig",
+    "skipQuestion": "Frage überspringen",
+    "errorGeneric": "Etwas ist schiefgelaufen. Bitte versuche es erneut."
+  },
+  "mock": {
+    "topReason": "Mehr Fertiggerichte und Snacks als üblich",
+    "items": {
+      "milk": "Milch",
+      "paprika": "Paprika",
+      "frozenPizza": "Tiefkühlpizza"
+    },
+    "itemContexts": {
+      "milk": "Der durchschnittliche Stückpreis war höher als in deinen letzten Bons.",
+      "paprika": "Du hast es diesen Monat öfter gekauft als üblich.",
+      "frozenPizza": "Du hast eine teurere Marke gewählt als sonst."
+    },
+    "categories": {
+      "snacks": "Snacks",
+      "readyMeals": "Fertiggerichte",
+      "drinks": "Getränke"
+    },
+    "savings": {
+      "milk": {
+        "title": "Milch ist bei Lidl oft günstiger",
+        "body": "Basierend auf aktuellen lokalen Bon-Mustern sind Basics wie Milch dort typischerweise günstiger."
+      },
+      "switch3": {
+        "title": "Spare 8–12 €/Woche durch 3 Umstellungen",
+        "body": "Wenn du ein paar häufige Käufe zu Märkten wechselst, die sie oft günstiger anbieten, könntest du pro Woche weniger ausgeben."
+      },
+      "readyMeals": {
+        "title": "Fertiggerichte nehmen in deinem Warenkorb zu",
+        "body": "Der Convenience-Anteil ist diesen Monat gestiegen — ein häufiger Treiber für höhere Summen."
+      }
+    }
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "subtitle": "Ganz einfach. Sprache jederzeit ändern."
+  },
+  "thanks": {
+    "title": "Alles bereit",
+    "subtitle": "Danke, dass du ReceiptIQ validierst.",
+    "body": "Wir senden Produktupdates und frühen Zugang an die von dir angegebene E-Mail. Wenn du möchtest, kannst du die Demo erneut starten und weitere Insights ansehen.",
+    "restartDemo": "Demo erneut starten",
+    "settings": "Sprache & Einstellungen",
+    "home": "Zur Startseite"
+  }
+}
